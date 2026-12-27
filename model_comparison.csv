@@ -1,0 +1,5 @@
+Model,MAE,MSE,RMSE,R2,Best Parameters
+Random Forest,722.351439716048,831973.4639021915,912.1257939024592,0.9523085745941565,"{'model__max_depth': 12, 'model__min_samples_split': 5, 'model__n_estimators': 100}"
+Linear Regression,762.5417292340514,911768.9244537816,954.8659196210647,0.9477344392163622,{}
+KNN Regressor,814.7723383642136,1033929.5264603052,1016.8232523208275,0.9407317961142596,"{'model__n_neighbors': 9, 'model__weights': 'distance'}"
+Decision Tree,807.808786933275,1049531.6292140856,1024.4665095619698,0.9398374328299234,"{'model__max_depth': 10, 'model__min_samples_split': 5}"
